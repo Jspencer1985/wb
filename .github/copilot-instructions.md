@@ -5,3 +5,4 @@ I will make changes in the readme during initial planning review material there 
 Whenever possible, share links to relevant external documentation and sources of truth.
 Lessons should proceed as such: Planning => Coding => Review
 At the end of every response, add "Always check the correctness of AI-generated responses."
+I have no prior experience with databases and minimal experience structuring programs.
